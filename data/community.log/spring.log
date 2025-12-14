@@ -1,0 +1,11 @@
+2025-12-14 20:51:44.419  INFO 21380 --- [main] com.nowcoder.community.LogTest           : Starting LogTest on 联想小新 with PID 21380 (started by Administrator in E:\Java\community)
+2025-12-14 20:51:44.421 DEBUG 21380 --- [main] com.nowcoder.community.LogTest           : Running with Spring Boot v2.1.11.RELEASE, Spring v5.1.12.RELEASE
+2025-12-14 20:51:44.422  INFO 21380 --- [main] com.nowcoder.community.LogTest           : No active profile set, falling back to default profiles: default
+2025-12-14 20:51:46.831  INFO 21380 --- [main] o.s.s.concurrent.ThreadPoolTaskExecutor  : Initializing ExecutorService 'applicationTaskExecutor'
+2025-12-14 20:51:46.993  INFO 21380 --- [main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page template: index
+2025-12-14 20:51:47.537  INFO 21380 --- [main] com.nowcoder.community.LogTest           : Started LogTest in 3.61 seconds (JVM running for 4.932)
+2025-12-14 20:51:47.791 DEBUG 21380 --- [main] com.nowcoder.community.LogTest           : debug log
+2025-12-14 20:51:47.792  INFO 21380 --- [main] com.nowcoder.community.LogTest           : info log
+2025-12-14 20:51:47.792  WARN 21380 --- [main] com.nowcoder.community.LogTest           : warn log
+2025-12-14 20:51:47.792 ERROR 21380 --- [main] com.nowcoder.community.LogTest           : error log
+2025-12-14 20:51:47.807  INFO 21380 --- [Thread-3] o.s.s.concurrent.ThreadPoolTaskExecutor  : Shutting down ExecutorService 'applicationTaskExecutor'
