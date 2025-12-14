@@ -1,7 +1,0 @@
-2025-12-14 21:00:41,872 INFO [main] c.n.c.LogTest [StartupInfoLogger.java:50] Starting LogTest on 联想小新 with PID 11144 (started by Administrator in E:\Java\community)
-2025-12-14 21:00:41,874 INFO [main] c.n.c.LogTest [SpringApplication.java:648] No active profile set, falling back to default profiles: default
-2025-12-14 21:00:44,191 INFO [main] o.s.s.c.ThreadPoolTaskExecutor [ExecutorConfigurationSupport.java:171] Initializing ExecutorService 'applicationTaskExecutor'
-2025-12-14 21:00:44,311 INFO [main] o.s.b.a.w.s.WelcomePageHandlerMapping [WelcomePageHandlerMapping.java:58] Adding welcome page template: index
-2025-12-14 21:00:44,779 INFO [main] c.n.c.LogTest [StartupInfoLogger.java:59] Started LogTest in 3.409 seconds (JVM running for 4.509)
-2025-12-14 21:00:45,040 INFO [main] c.n.c.LogTest [LogTest.java:21] info log
-2025-12-14 21:00:45,055 INFO [Thread-3] o.s.s.c.ThreadPoolTaskExecutor [ExecutorConfigurationSupport.java:208] Shutting down ExecutorService 'applicationTaskExecutor'
